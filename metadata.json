@@ -1,0 +1,9 @@
+{
+  "name": "Amador - Quản lý đội thợ",
+  "description": "Một hệ thống quản lý chuyên nghiệp dành cho các đội thợ nhôm kính của Amador, bao gồm lập kế hoạch công việc, đề xuất đội thợ bằng AI, trung tâm liên lạc trực tiếp, hoạch định lộ trình, theo dõi thanh toán, đánh giá hiệu suất, báo cáo và phân tích trực quan, và tích hợp các thông tin chi tiết do AI cung cấp để duy trì một đội ngũ lao động chất lượng cao.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "prompt": ""
+}

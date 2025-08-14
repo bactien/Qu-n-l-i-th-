@@ -1,0 +1,22 @@
+{
+  "short_name": "Amador",
+  "name": "Amador - Quản lý đội thợ",
+  "description": "Một hệ thống quản lý chuyên nghiệp dành cho các đội thợ nhôm kính của Amador.",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f1f5f9",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#0284c7"
+}
